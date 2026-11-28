@@ -1,8 +1,8 @@
 class Jamdesk < Formula
   desc "Documentation platform CLI"
   homepage "https://www.jamdesk.com"
-  url "https://registry.npmjs.org/jamdesk/-/jamdesk-1.1.233.tgz"
-  sha256 "5c6992706465a59e66d67e7a5be9d50c2f04856373ce79084537e7f47aef25ce"
+  url "https://registry.npmjs.org/jamdesk/-/jamdesk-1.1.234.tgz"
+  sha256 "cfb90847358c5381e4816e86eaa76eaa67638b971c1b4d384887633f31d69c77"
   license "Apache-2.0"
 
   depends_on "node"
